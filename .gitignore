@@ -1,0 +1,33 @@
+# Tests — automated test scripts, not part of the distributed tool
+tests/
+
+# Build docs — client data and reference files (not source code)
+.build-docs/context/
+
+# Python
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Environment
+.env
+*.log
+
+# Claude
+.claude/
